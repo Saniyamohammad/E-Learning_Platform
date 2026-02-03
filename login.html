@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduvera - Login</title>
+    <link rel="stylesheet" href="login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="login-wrapper">
+    <div class="login-container">
+        <div class="login-header">
+            <h1>Eduvera</h1>
+            <p>Welcome back! Please login to your account.</p>
+        </div>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="username">Email Address</label>
+                <input type="email" id="username" placeholder="name@company.com">
+                <small class="error">Error message</small>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="••••••••">
+                <small class="error">Error message</small>
+            </div>
+
+            <button type="submit" class="login-btn">Login</button>
+            <p id="successMsg"></p>
+        </form>
+        
+        <div class="login-footer">
+            <p>Don't have an account? <a href="#">Sign Up</a></p>
+        </div>
+    </div>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

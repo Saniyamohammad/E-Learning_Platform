@@ -1,0 +1,214 @@
+/* ===================================================
+   EDUVERA CAREER PAGE - COMPLETE REPLACEMENT FILE
+   =================================================== */
+
+/* --- 1. Global Reset & Basic Styling --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- 2. Hero Section (Join Us) --- */
+.career-hero {
+    position: relative;
+    width: 100%;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    /* This adds the light blue tint over the image to match Screenshot 235 */
+    background: linear-gradient(to right, rgba(235, 244, 255, 0.95) 30%, rgba(235, 244, 255, 0.4)), 
+                url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 10%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.section-tag {
+    color: #1e1d4d;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    display: block;
+    text-transform: uppercase;
+}
+
+.career-hero h1 {
+    font-size: 3.5rem;
+    color: #1e1d4d;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero-desc {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    background-color: #1e1d4d;
+    color: #fff;
+    padding: 16px 35px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #d4c4b5;
+    color: #1e1d4d;
+}
+
+/* --- 3. Career List Section (The 3x2 Grid) --- */
+.career-list-section {
+    padding: 100px 10%;
+    text-align: center;
+    background-color: #f4f8ff; /* Light blue background like Screenshot 231 */
+}
+
+.section-title h2 {
+    font-size: 2.8rem;
+    color: #1e1d4d;
+    margin-bottom: 50px;
+}
+
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Forces 3 columns */
+    gap: 30px;
+}
+
+.job-card {
+    background: #fff;
+    border: 1px solid #eef2f6;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: left;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+}
+
+.job-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(30, 29, 77, 0.1);
+    border-color: #1e1d4d;
+}
+
+.job-card h3 {
+    color: #1e1d4d;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    min-height: 3.5rem; /* Keeps titles aligned */
+}
+
+.job-meta {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.job-meta i {
+    color: #1e1d4d;
+}
+
+.job-card p {
+    color: #777;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+.apply-now {
+    color: #1e1d4d;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* --- 4. Benefits Section --- */
+.benefits-section {
+    padding: 100px 10%;
+    background-color: #fff;
+}
+
+.benefits-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.benefits-text { flex: 1; }
+.benefits-image { flex: 1; }
+.benefits-image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: #fdfaf5; /* Cream tint from Screenshot 234 */
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.benefit-icon {
+    background: #fff;
+    min-width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: #1e1d4d;
+    font-size: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.benefit-info h4 {
+    color: #1e1d4d;
+    margin-bottom: 8px;
+    font-size: 1.25rem;
+}
+
+/* --- 5. Responsive Design --- */
+@media (max-width: 1024px) {
+    .job-grid { grid-template-columns: repeat(2, 1fr); }
+    .benefits-container { flex-direction: column; }
+}
+
+@media (max-width: 768px) {
+    .job-grid { grid-template-columns: 1fr; }
+    .career-hero h1 { font-size: 2.5rem; }
+}
+
+/* ----------- */
+html {
+  scroll-behavior: smooth;
+}
+.apply-now:hover,
+.btn-primary:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+}

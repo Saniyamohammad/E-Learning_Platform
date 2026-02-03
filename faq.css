@@ -1,0 +1,293 @@
+/* Layout Wrapper */
+.edu-faq-main {
+    padding: 80px 10%;
+    background-color: #fff;
+}
+
+.edu-faq-wrapper {
+    display: flex;
+    /* This makes both columns the same height */
+    align-items: stretch; 
+    gap: 60px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* Media Side (Left) */
+.edu-faq-media {
+    flex: 1;
+    display: flex;
+}
+
+.edu-faq-media img {
+    width: 100%;
+    /* This forces the image to fill the entire height of the text side */
+    height: 100%; 
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+/* Content Side (Right) */
+.edu-faq-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.edu-tag {
+    color: #1e1d4d;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.edu-faq-content h2 {
+    font-size: 3.5rem;
+    color: #1e1d4d;
+    margin-bottom: 30px;
+}
+
+/* Accordion Styling */
+.edu-acc-item {
+    margin-bottom: 12px;
+}
+
+.edu-acc-header {
+    background-color: #1e1d4d;
+    color: white;
+    padding: 22px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.edu-acc-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    background: #f4f8ff;
+    border-radius: 0 0 10px 10px;
+}
+
+.edu-acc-item.active .edu-acc-body {
+    max-height: 400px; /* High enough to allow for text expansion */
+}
+
+.edu-acc-inner {
+    padding: 25px 30px;
+    line-height: 1.7;
+    color: #444;
+}
+
+/* ====================== */
+/* Container Layout */
+.edu-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.edu-contact-section {
+    padding: 100px 0;
+    background-color: #fdfaf5;
+}
+
+/* Flexbox Stretch ensures both columns have equal height */
+.edu-contact-card {
+    display: flex;
+    align-items: stretch; 
+    background: #fff;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+.edu-contact-img {
+    flex: 1;
+    display: flex;
+}
+
+.edu-contact-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This makes the image stretch without distortion */
+    display: block;
+}
+
+.edu-contact-form-wrapper {
+    flex: 1;
+    padding: 60px;
+    background-color: #1e1d4d;
+    color: #fff;
+}
+
+/* Form Elements */
+.edu-tag {
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.edu-title.light {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 35px;
+    color: #fff;
+}
+
+.edu-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.edu-input-row {
+    display: flex;
+    gap: 20px;
+}
+
+.edu-form input, 
+.edu-form textarea {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1); /* Semi-transparent background */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 18px;
+    color: #fff;
+    border-radius: 8px;
+    outline: none;
+}
+
+.edu-form textarea {
+    height: 150px;
+    resize: none;
+}
+
+.edu-btn {
+    background-color: #e9e2d6;
+    color: #1e1d4d;
+    padding: 18px 35px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    width: fit-content;
+    text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .edu-contact-card { flex-direction: column; }
+    .edu-contact-img img { height: 350px; }
+}
+
+
+@media (max-width: 768px) {
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #1e1d4d;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    padding: 20px;
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li a {
+    color: #fff;
+  }
+
+  .dropdown-menu {
+    display: none;
+    flex-direction: column;
+    padding-left: 15px;
+  }
+
+  .dropdown.active .dropdown-menu {
+    display: flex;
+  }
+}
+/* ================= MOBILE MENU FIX ================= */
+
+@media (max-width: 992px) {
+
+  .menu-toggle {
+    display: block;
+    cursor: pointer;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    display: none;
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+    padding: 12px 0;
+  }
+
+  .dropdown-menu {
+    display: none;
+    flex-direction: column;
+    padding-left: 15px;
+  }
+
+  .dropdown.active .dropdown-menu {
+    display: block;
+  }
+}
+
+
+
+/* ===== MOBILE MENU TEXT VISIBILITY FIX ===== */
+@media (max-width: 992px) {
+
+  .nav-links {
+    background-color: #1e1d4d; /* dark background */
+  }
+
+  .nav-links li a {
+    color: #ffffff !important;
+    font-size: 16px;
+    display: block;
+    width: 100%;
+  }
+
+  .dropdown {
+    color: #ffffff;
+    width: 100%;
+  }
+
+  .dropdown-menu {
+    background-color: #2a294d;
+  }
+
+  .dropdown-menu li a {
+    color: #ffffff !important;
+  }
+}

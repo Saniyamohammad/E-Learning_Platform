@@ -1,0 +1,245 @@
+.course-details {
+    padding: 80px 10%;
+    background-color: #fff;
+}
+
+.details-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.details-main { flex: 2; }
+.details-sidebar { flex: 1; position: sticky; top: 20px; }
+
+/* Main Content Styles */
+.desc-text { color: #666; line-height: 1.8; margin-bottom: 30px; }
+
+.video-preview-container {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.video-preview-container img { width: 100%; height: 400px; object-fit: cover; }
+
+.play-button {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    width: 60px;
+    height: 60px;
+    background: #1e1d4d;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    border: 5px solid rgba(255,255,255,0.2);
+    cursor: pointer;
+}
+
+.points-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.point-item { color: #1e1d4d; font-weight: 500; display: flex; align-items: center; gap: 10px; }
+.point-item i { color: #5a5af3; font-weight: bold; }
+
+/* Sidebar Card Styles */
+.sidebar-card {
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+.dark-card { background-color: #1e1d4d; color: white; }
+.light-card { background-color: #fdfaf5; color: #1e1d4d; border: 1px solid #f2e9de; }
+
+.instructor-info { display: flex; align-items: center; gap: 15px; margin: 20px 0; }
+.instructor-info img { width: 50px; height: 50px; border-radius: 50%; }
+.inst-name { font-weight: bold; margin: 0; }
+.inst-title { font-size: 0.8rem; color: #ccc; margin: 0; }
+
+.include-list, .category-links { list-style: none; padding: 0; margin: 20px 0; }
+.include-list li, .category-links li { margin-bottom: 15px; display: flex; align-items: center; gap: 12px; }
+
+.enroll-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #d4c4b5;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #1e1d4d;
+    cursor: pointer;
+}
+
+.category-links i { color: #1e1d4d; font-weight: bold; }
+
+
+/* ------------ */
+.video-preview-container {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden; /* This rounds the image corners */
+}
+
+.video-preview-container img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+.play-button {
+    position: absolute;
+    bottom: 20px; /* Positions button at bottom-left like screenshot */
+    left: 20px;
+    background: #1e1d4d;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.2); /* Outer ring effect */
+}
+
+
+/* =============== */
+/* ============================
+   COURSE DETAIL RESPONSIVE
+============================ */
+
+/* ----------- Tablets (≤1024px) ----------- */
+@media (max-width: 1024px) {
+
+    .course-details {
+        padding: 70px 5%;
+    }
+
+    .details-container {
+        flex-direction: column;
+    }
+
+    .details-main,
+    .details-sidebar {
+        width: 100%;
+    }
+
+    .details-sidebar {
+        position: static; /* disable sticky on tablet */
+        margin-top: 40px;
+    }
+
+    .video-preview-container img {
+        height: 320px;
+    }
+
+    .points-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ----------- Mobile (≤768px) ----------- */
+@media (max-width: 768px) {
+
+    .course-details {
+        padding: 60px 4%;
+    }
+
+    .details-main h2,
+    .key-points-section h3 {
+        font-size: 1.4rem;
+    }
+
+    .desc-text {
+        font-size: 0.95rem;
+    }
+
+    .video-preview-container img {
+        height: 250px;
+    }
+
+    .play-button {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+        bottom: 15px;
+        left: 15px;
+    }
+
+    .sidebar-card {
+        padding: 25px;
+    }
+
+    .enroll-btn {
+        padding: 14px;
+        font-size: 0.95rem;
+    }
+
+    .include-list li,
+    .category-links li {
+        font-size: 0.9rem;
+    }
+}
+
+/* ----------- Small Mobile (≤480px) ----------- */
+@media (max-width: 480px) {
+
+    .details-main h2 {
+        font-size: 1.3rem;
+    }
+
+    .video-preview-container img {
+        height: 200px;
+    }
+
+    .play-button {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .sidebar-card {
+        padding: 20px;
+    }
+
+    .instructor-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .instructor-info img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .enroll-btn {
+        font-size: 0.9rem;
+    }
+}
+/* ======================== */
+/* Mobile Dropdown Menu Fix for CourseList Page */
+@media (max-width: 768px) {
+    /* Ensure mobile dropdown links are visible (white) */
+    .nav-links .dropdown-menu li a {
+        color: #ffffff !important;   /* White text only on mobile */
+        font-weight: 500;
+        font-size: 1.05rem;          /* slightly larger for readability */
+    }
+
+    /* Optional: hover effect for mobile dropdown */
+    .nav-links .dropdown-menu li:hover {
+        background-color: rgba(255,255,255,0.1); /* subtle overlay on hover */
+    }
+}
+
+

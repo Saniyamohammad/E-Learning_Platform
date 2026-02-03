@@ -1,0 +1,82 @@
+/* ================= ERROR PAGE ================= */
+
+.edu-error-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 50px 10%;
+    background: #f9f9f9;
+}
+
+.edu-error-content {
+    text-align: center;
+}
+
+.edu-tag {
+    color: #ff4c60;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.edu-error-code {
+    font-size: 120px;
+    color: #1e1d4d;
+    margin: 0;
+}
+
+.edu-error-desc {
+    font-size: 18px;
+    color: #555;
+    margin: 20px 0;
+}
+
+.edu-btn {
+    padding: 12px 30px;
+    background: #1e1d4d;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.edu-btn:hover {
+    background: #ff4c60;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .edu-error-code {
+        font-size: 100px;
+    }
+
+    .edu-error-desc {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .edu-error-code {
+        font-size: 80px;
+    }
+    .edu-error-desc {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .edu-error-code {
+        font-size: 60px;
+    }
+    .edu-error-desc {
+        font-size: 14px;
+    }
+    .edu-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
